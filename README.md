@@ -13,6 +13,8 @@ Display video of AOI can be download in [Google drive](https://drive.google.com/
 
 Our paper is currently accepted by  IEEE/ASME Transactions on Mechatronics.
 
+## Cite
+
 ```
 @ARTICLE{11449045,
   author={Li, Haoyuan and Yu, Ruiyun and Guo, Bingyang and Zhen, Shi and Zhang, Zhengtao},
